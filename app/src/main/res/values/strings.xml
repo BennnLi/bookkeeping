@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">记账工具</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">首页</string>
+    <string name="nav_transactions">明细</string>
+    <string name="nav_statistics">统计</string>
+    <string name="nav_budget">预算</string>
+    <string name="nav_settings">设置</string>
+
+    <!-- Home Screen -->
+    <string name="home_greeting">你好！</string>
+    <string name="home_month_income">本月收入</string>
+    <string name="home_month_expense">本月支出</string>
+    <string name="home_month_balance">本月结余</string>
+    <string name="home_recent_transactions">最近交易</string>
+    <string name="home_view_all">查看全部</string>
+    <string name="home_budget_progress">预算进度</string>
+
+    <!-- Transaction Screen -->
+    <string name="transaction_add">添加交易</string>
+    <string name="transaction_edit">编辑交易</string>
+    <string name="transaction_income">收入</string>
+    <string name="transaction_expense">支出</string>
+    <string name="transaction_amount">金额</string>
+    <string name="transaction_category">分类</string>
+    <string name="transaction_date">日期</string>
+    <string name="transaction_note">备注</string>
+    <string name="transaction_save">保存</string>
+    <string name="transaction_delete">删除</string>
+    <string name="transaction_delete_confirm">确定要删除这笔交易吗？</string>
+    <string name="transaction_search_hint">搜索交易...</string>
+    <string name="transaction_filter_all">全部</string>
+    <string name="transaction_filter_income">收入</string>
+    <string name="transaction_filter_expense">支出</string>
+    <string name="transaction_empty">暂无交易记录</string>
+    <string name="transaction_empty_hint">点击右下角按钮添加第一笔交易</string>
+
+    <!-- Statistics Screen -->
+    <string name="statistics_title">统计</string>
+    <string name="statistics_monthly">月度</string>
+    <string name="statistics_yearly">年度</string>
+    <string name="statistics_income">收入</string>
+    <string name="statistics_expense">支出</string>
+    <string name="statistics_balance">结余</string>
+    <string name="statistics_category_breakdown">分类明细</string>
+    <string name="statistics_trend">趋势</string>
+    <string name="statistics_comparison">对比</string>
+
+    <!-- Budget Screen -->
+    <string name="budget_title">预算</string>
+    <string name="budget_set_overall">设置总预算</string>
+    <string name="budget_add_category">添加分类预算</string>
+    <string name="budget_edit">编辑预算</string>
+    <string name="budget_delete">删除预算</string>
+    <string name="budget_amount_limit">预算金额</string>
+    <string name="budget_spent">已花费</string>
+    <string name="budget_remaining">剩余</string>
+    <string name="budget_progress">进度</string>
+    <string name="budget_over_budget">已超支</string>
+    <string name="budget_empty">暂无预算设置</string>
+    <string name="budget_empty_hint">设置预算来控制您的支出</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">设置</string>
+    <string name="settings_default_currency">默认货币</string>
+    <string name="settings_exchange_rate">汇率管理</string>
+    <string name="settings_dark_mode">深色模式</string>
+    <string name="settings_dark_mode_follow_system">跟随系统</string>
+    <string name="settings_dark_mode_light">浅色</string>
+    <string name="settings_dark_mode_dark">深色</string>
+    <string name="settings_about">关于</string>
+    <string name="settings_version">版本</string>
+    <string name="settings_clear_data">清除数据</string>
+    <string name="settings_clear_data_confirm">确定要清除所有数据吗？此操作不可恢复。</string>
+
+    <!-- Currency -->
+    <string name="currency_select">选择货币</string>
+    <string name="currency_converter">汇率转换</string>
+    <string name="currency_amount_input">输入金额</string>
+    <string name="currency_from">源货币</string>
+    <string name="currency_to">目标货币</string>
+    <string name="currency_result">转换结果</string>
+    <string name="currency_refresh_rates">刷新汇率</string>
+    <string name="currency_edit_rate">编辑汇率</string>
+    <string name="currency_last_updated">最后更新</string>
+
+    <!-- Common -->
+    <string name="common_confirm">确定</string>
+    <string name="common_cancel">取消</string>
+    <string name="common_save">保存</string>
+    <string name="common_delete">删除</string>
+    <string name="common_edit">编辑</string>
+    <string name="common_add">添加</string>
+    <string name="common_search">搜索</string>
+    <string name="common_no_data">暂无数据</string>
+    <string name="common_loading">加载中...</string>
+    <string name="common_error">出错了</string>
+    <string name="common_retry">重试</string>
+    <string name="common_yuan">元</string>
+
+    <!-- Categories -->
+    <string name="category_dining">餐饮</string>
+    <string name="category_transport">交通</string>
+    <string name="category_shopping">购物</string>
+    <string name="category_housing">住房</string>
+    <string name="category_entertainment">娱乐</string>
+    <string name="category_medical">医疗</string>
+    <string name="category_education">教育</string>
+    <string name="category_communication">通讯</string>
+    <string name="category_clothing">服饰</string>
+    <string name="category_daily">日用</string>
+    <string name="category_salary">工资</string>
+    <string name="category_parttime">兼职</string>
+    <string name="category_investment">投资</string>
+    <string name="category_gift">红包</string>
+    <string name="category_other">其他</string>
+
+    <!-- Date -->
+    <string name="date_today">今天</string>
+    <string name="date_yesterday">昨天</string>
+    <string name="date_picker_title">选择日期</string>
+    <string name="date_picker_confirm">确定</string>
+    <string name="date_picker_cancel">取消</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_budget">预算提醒</string>
+    <string name="notification_channel_budget_desc">当支出超过预算时提醒</string>
+    <string name="notification_budget_alert">预算超支提醒</string>
+    <string name="notification_budget_alert_desc">您的支出已超过预算限制</string>
+</resources>
